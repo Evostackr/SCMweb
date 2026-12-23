@@ -2947,3 +2947,16 @@ ol {
   color: #2563EB;
   background-color: #fff;
 }
+
+@keyframes footer-marquee-ltr {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+.footer-badges-track:hover {
+  animation-play-state: paused;
+}
