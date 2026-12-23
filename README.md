@@ -63,6 +63,14 @@ SCMweb/
 
 ---
 
+## 🏆 Featured & Launches (Total: 3)
+
+1. **Twelve Tools** — [twelve.tools](https://twelve.tools)
+2. **Smol Launch** — [smollaunch.com](https://smollaunch.com)
+3. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
+
+---
+
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
 Built with passion by **[Evostackr](https://github.com/Evostackr)**.
