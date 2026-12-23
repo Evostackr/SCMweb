@@ -63,7 +63,7 @@ SCMweb/
 
 ---
 
-## 🏆 Featured & Launches (Total: 7)
+## 🏆 Featured & Launches (Total: 8)
 
 1. **Twelve Tools** — [twelve.tools](https://twelve.tools)
 2. **Smol Launch** — [smollaunch.com](https://smollaunch.com)
@@ -71,7 +71,8 @@ SCMweb/
 4. **neeed.directory** — [neeed.directory](https://neeed.directory)
 5. **MarketingDB** — [marketingdb.live](https://marketingdb.live)
 6. **Nick Launches** — [nicklaunches.com](https://nicklaunches.com/products/sms-campaign-manager/)
-7. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
+7. **SaaSCity** — [saascity.io](https://saascity.io)
+8. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
 
 ---
 
