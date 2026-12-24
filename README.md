@@ -63,7 +63,7 @@ SCMweb/
 
 ---
 
-## 🏆 Featured & Launches (Total: 14)
+## 🏆 Featured & Launches (Total: 15)
 
 1. **Twelve Tools** — [twelve.tools](https://twelve.tools)
 2. **Smol Launch** — [smollaunch.com](https://smollaunch.com)
@@ -78,7 +78,8 @@ SCMweb/
 11. **LaunchNest** — [launchnest.io](https://launchnest.io/p/sms-campaign-manager)
 12. **DodoDirectory** — [dododirectory.com](https://dododirectory.com)
 13. **aat.ee** — [aat.ee](https://www.aat.ee)
-14. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
+14. **Idea Kiln** — [ideakiln.com](https://ideakiln.com/ideas/sms-campaign-manager)
+15. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
 
 ---
 
