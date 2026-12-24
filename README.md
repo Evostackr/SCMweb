@@ -63,7 +63,7 @@ SCMweb/
 
 ---
 
-## 🏆 Featured & Launches (Total: 26)
+## 🏆 Featured & Launches (Total: 27)
 
 1. **Twelve Tools** — [twelve.tools](https://twelve.tools)
 2. **Smol Launch** — [smollaunch.com](https://smollaunch.com)
@@ -90,7 +90,8 @@ SCMweb/
 23. **LemonLaunch** — [lemonlaunch.dev](https://lemonlaunch.dev/marketing/sms-campaign-manager)
 24. **EasyLaunch** — [easylaunch.dev](https://easylaunch.dev/marketing/sms-campaign-manager)
 25. **Super Launch** — [superlaun.ch](https://www.superlaun.ch/products/6897)
-26. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
+26. **DanielLaunches** — [daniellaunches.com](https://daniellaunches.com)
+27. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
 
 ---
 
