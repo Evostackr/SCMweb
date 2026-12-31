@@ -63,7 +63,7 @@ SCMweb/
 
 ---
 
-## 🏆 Featured & Launches (Total: 31)
+## 🏆 Featured & Launches (Total: 32)
 
 1. **Twelve Tools** — [twelve.tools](https://twelve.tools)
 2. **Smol Launch** — [smollaunch.com](https://smollaunch.com)
@@ -95,7 +95,8 @@ SCMweb/
 28. **Launch Ranking** — [launchranking.com](https://launchranking.com/projects/sms-campaign-manager)
 29. **There's A Tool For** — [theresatoolfor.com](https://theresatoolfor.com/projects/sms-campaign-manager)
 30. **Discover New Tools** — [discovernewtools.com](https://discovernewtools.com/projects/sms-campaign-manager)
-31. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
+31. **Outvote** — [outvote.lol](https://outvote.lol/p/sms-campaign-manager-evostackr-in)
+32. **Product Hunt** — Launch ([PRODUCT_HUNT.md](PRODUCT_HUNT.md))
 
 ---
 
